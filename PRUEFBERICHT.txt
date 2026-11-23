@@ -1,0 +1,14 @@
+Pruefung der Navigationspfeile und Treppe 1
+
+Alle 148 Pfeile verwenden nun die individuellen Rotationswerte aus dem originalen Marzipano-Projekt (statt aus dem Panoramawinkel geschaetzte Links/Rechts-Richtungen).
+
+Korrigierte Treppenverbindung:
+- 2. Stock, Treppe 1 -> 1. Stock, Treppe 1 (vorher faelschlich direkt Eingangsbereich).
+
+Unveraendert: Panoramabilder, Pfeilpositionen, VR-/Controllertechnik, alle anderen Zielverknuepfungen.
+
+Grenzen: Die urspruenglichen Navigationsdaten koennen selbst Fehler enthalten. Ohne Grundriss/VR-Begehung lassen sich die realen Wege nicht abschliessend verifizieren.
+
+Verbindungen ohne Marzipano-Rotation: []
+
+Treppenhaus 2 im 1. Stock: Ersatzansicht durch rekonstruiertes Originalpanorama aus Marzipano-Kacheln ersetzt. Die drei Originalverknuepfungen und deren Pfeilrotationen wurden mit data.js abgeglichen und unveraendert uebernommen.
