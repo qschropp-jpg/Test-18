@@ -177,6 +177,7 @@ function resize(){
   camera.updateProjectionMatrix();
 }
 addEventListener("resize",resize); resize();
+  renderer.render(scene,camera);
 
 const raycaster=new THREE.Raycaster();
 const tempMatrix=new THREE.Matrix4();
