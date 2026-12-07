@@ -169,6 +169,7 @@ async function switchScene(id){
 }
 
 await switchScene(currentSceneId);
+  renderer.initTexture(panorama.material.map);
 
 function resize(){
   renderer.setSize(innerWidth,innerHeight,false);
