@@ -232,7 +232,14 @@ if(navigator.xr){
   } catch(e) { support.textContent="WebXR-Prüfung fehlgeschlagen: "+e.message; }
 } else support.textContent="WebXR ist in diesem Browser nicht verfügbar.";
 
-renderer.xr.addEventListener("sessionstart",()=>document.body.classList.add("invr"));
+renderer.xr.addEventListener("sessionstart", async () => {
+  document.body.classList.add("invr");
+
+  await switchScene(currentSceneId);
+
+  panorama.material.map.needsUpdate = true;
+  panorama.material.needsUpdate = true;
+});
 renderer.xr.addEventListener("sessionend",()=>document.body.classList.remove("invr"));
 
 renderer.setAnimationLoop(()=>{
